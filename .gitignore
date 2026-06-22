@@ -1,0 +1,7 @@
+CLAUDE.md
+CLAUDE.local.md
+.DS_Store
+.env
+node_modules/
+.next/
+prisma/dev.db
